@@ -1,0 +1,12 @@
+.env
+.env.local
+
+node_modules
+.next
+
+data
+
+*.backup.js
+worker.backup*
+report.backup*
+
